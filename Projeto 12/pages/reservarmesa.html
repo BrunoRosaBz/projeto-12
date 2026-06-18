@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservar Mesa - Boi na Brasa</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1> Boi na Brasa</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="cardápio.html">Cardápio</a></li>
+                    <li><a href="rodízio.html">Rodízio</a></li>
+                    <li><a href="bebidas.html">Bebidas</a></li>
+                    <li><a href="reservarmesa.html" class="active">Reservar Mesa</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="reserva-header">
+            <h1>RESERVE SUA MESA</h1>
+            <h2>Faça sua Reserva</h2>
+            <p>Garanta seu lugar e evite esperas. Confirmamos em até 2 horas por e-mail ou telefone.</p>
+        </section>
+
+
+        <section class="reserva-form">
+            <div class="reserva-info">
+                <div class="info-contato">
+                    <h3>Contato direto</h3>
+                    <address>
+                        (51) 3333-4444<br>
+                        reservas@boinabrasa.com.br
+                    </address>
+                </div>
+                <div class="info-local">
+                    <h3>Onde estamos</h3>
+                    <address>
+                        Av. das Araucárias, 1540<br>
+                        Bairro Centro<br>
+                        Porto Alegre - RS<br>
+                        CEP 90.040-370
+                    </address>
+                </div>
+                <div class="info-horarios">
+                    <h3>Horários</h3>
+                    <ul>
+                        <li>Seg - Sex: 12h-15h e 19h-23h</li>
+                        <li>Sábados: 12h-23h30</li>
+                        <li>Domingos: 12h-22h</li>
+                    </ul>
+                </div>
+            </div>
+
+            <form class="form-reserva">
+                <div class="form-grid">
+                    <div class="form-group telacheia ">
+                        <label for="nome">Nome completo </label>
+                        <input type="text" id="nome" placeholder="Seu nome" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail </label>
+                        <input type="email" id="email" placeholder="seu@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefone">Telefone </label>
+                        <input type="tel" id="telefone" placeholder="(51) 99999-9999" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pessoas">Número de pessoas </label>
+                        <select id="pessoas" required>
+                            <option>1 pessoa</option>
+                            <option>2 pessoas</option>
+                            <option>3 pessoas</option>
+                            <option>4 pessoas</option>
+                            <option>5 pessoas</option>
+                            <option>6+ pessoas</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="data">Data desejada </label>
+                        <input type="date" id="data" placeholder="dd/mm/aaaa" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="horario">Horário preferido </label>
+                        <select id="horario" required>
+                            <option value="">Selecione...</option>
+                            <option>12:00</option>
+                            <option>12:30</option>
+                            <option>13:00</option>
+                            <option>19:00</option>
+                            <option>19:30</option>
+                            <option>20:00</option>
+                            <option>20:30</option>
+                            <option>21:00</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group telacheia">
+                        <label for="ocasiao">Ocasão especial (opcional)</label>
+                        <select id="ocasiao">
+                            <option>Nenhuma em especial</option>
+                            <option>Aniversário</option>
+                            <option>Casamento</option>
+                            <option>Namoro</option>
+                            <option>Negócios</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group telacheia">
+                        <label for="observacoes">Observações (alergias, cadeirante, etc.)</label>
+                        <textarea id="observacoes" rows="4"
+                            placeholder="Informe restrições alimentares, necessidades especiais ou pedidos..."></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-reserva">Solicitar Reserva</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3> Boi na Brasa</h3>
+                <p>Tradição gaúcha desde 1998</p>
+            </div>
+            <div class="footer-section">
+                <h4>Horários</h4>
+                <address>
+                    Seg - Sex: 12h-15h e 19h-23h<br>
+                    Sábados: 12h-23h30<br>
+                    Domingos: 12h-22h
+                </address>
+            </div>
+            <div class="footer-section">
+                <h4>Contato</h4>
+                <address>
+                    (51) 3333-4444<br>
+                    contato@boinabrasa.com.br<br>
+                    Av. das Araucárias, 1540<br>
+                    Porto Alegre - RS
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p> 2026 Boi na Brasa - Todos os direitos reservados</p>
+        </div>
+    </footer>
+</body>
+
+</html>
